@@ -1596,7 +1596,7 @@ This officially concludes the Backrooms.local Hybrid Cloud Identity and Access M
 ---
 
 <p align="center">
-  <a href="PREVIOUS_PROJECT_URL">← Previous Project: Backup Linux File Server</a>
+  <a href="https://github.com/whoami-tylerjackson01/Backup-Linux-File-Server/blob/main/README.md">← Previous Project: Backup Linux File Server</a>
   &nbsp; | &nbsp;
-  <a href="PORTFOLIO_URL">Return to Main Portfolio</a>
+  <a href="https://github.com/whoami-tylerjackson01/whoami-tylerjackson01/blob/main/README.md">Return to Main Portfolio</a>
 </p>
